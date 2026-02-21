@@ -1,0 +1,5 @@
+{
+  "name": "SerenityAI",
+  "description": "An emotionally intelligent AI platform for mental well-being awareness, providing personalized insights and emotional tracking.",
+  "requestFramePermissions": ["microphone"]
+}
